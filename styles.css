@@ -1,0 +1,128 @@
+:root {
+  --bg:#0f1221;
+  --card:rgba(255,255,255,.08);
+  --text:rgba(255,255,255,.92);
+  --muted:rgba(255,255,255,.72);
+  --border:rgba(255,255,255,.14);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(1200px 600px at 20% -10%,#2a2f6b,transparent),
+             radial-gradient(900px 500px at 90% 10%,#4b1f48,transparent),
+             var(--bg);
+  color:var(--text);
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+}
+
+.wrap{max-width:900px;margin:0 auto;padding:26px;position:relative;z-index:2}
+h1{font-size:clamp(2.2rem,4vw,3.2rem)}
+.sub{color:var(--muted)}
+.big{font-size:1.3rem}
+
+.badge{
+  display:inline-block;
+  padding:8px 12px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.06);
+}
+
+.card{
+  margin:16px 0;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  background:var(--card);
+  backdrop-filter:blur(10px);
+}
+
+.row{display:flex;gap:10px;flex-wrap:wrap}
+
+button{
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.12);
+  color:var(--text);
+}
+
+button.ghost{background:transparent}
+
+.heroFrame{
+  position:relative;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.heroFrame img{
+  width:100%;
+  display:block;
+  cursor:pointer;
+}
+
+.label{
+  position:absolute;
+  left:14px;
+  bottom:14px;
+  background:rgba(0,0,0,.55);
+  padding:10px 12px;
+  border-radius:14px;
+}
+
+.bubble{
+  position:absolute;
+  right:18px;
+  bottom:80px;
+  max-width:260px;
+  background:rgba(255,255,255,.92);
+  color:#000;
+  padding:10px 12px;
+  border-radius:14px;
+  display:none;
+}
+
+.bubble:after{
+  content:"";
+  position:absolute;
+  right:26px;
+  bottom:-10px;
+  border-left:10px solid transparent;
+  border-right:10px solid transparent;
+  border-top:12px solid rgba(255,255,255,.92);
+}
+
+.treeZone{
+  position:absolute;
+  left:10%;
+  top:0;
+  width:45%;
+  height:80%;
+  opacity:0;
+}
+
+.meter{
+  width:100%;
+  height:18px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:rgba(0,0,0,.18);
+  overflow:hidden;
+}
+
+.meterFill{
+  height:100%;
+  width:87%;
+  background:rgba(255,255,255,.75);
+  transition:width .25s ease;
+}
+
+.tiny{color:var(--muted);font-size:.9rem}
+
+#snow{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bubbis HQ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="wrap">
+  <span class="badge">🎄 Bubbis HQ</span>
+  <h1>Bubbis HQ</h1>
+  <p class="sub">Powered by love, snacks, and poor decision-making.</p>
+</header>
+
+<section class="hero wrap">
+  <div class="heroFrame">
+    <img id="heroImg" src="hero.jpg" alt="Holiday family photo" />
+    <div class="label" id="heroLabel">Click the photo 👆</div>
+
+    <div class="bubble" id="dogBubble"></div>
+    <button class="treeZone" id="treeZone"></button>
+  </div>
+
+  <div class="row" style="margin-top:12px;">
+    <button id="newCaptionBtn">New Caption</button>
+    <button id="toggleBubbleBtn" class="ghost">Dog Thoughts</button>
+  </div>
+
+  <p class="tiny">Click the tree lights a suspicious number of times.</p>
+</section>
+
+<main class="wrap">
+
+<section class="card">
+  <h2>Pee-Yourself Counter™</h2>
+  <p class="sub">A completely scientific measurement.</p>
+
+  <div class="row">
+    <button id="oopsBtn">I Oops’d</button>
+    <button id="oopsUndoBtn" class="ghost">Undo</button>
+    <button id="oopsResetBtn" class="ghost">Reset</button>
+  </div>
+
+  <p class="big">Total Oops: <span id="oopsCount">0</span></p>
+  <p id="oopsRoast" class="tiny"></p>
+</section>
+
+<section class="card">
+  <h2>Nubby Status</h2>
+  <p class="sub">Live baking progress.</p>
+
+  <div class="meter">
+    <div class="meterFill" id="nubbyFill"></div>
+  </div>
+
+  <p class="big">Currently baking: <span id="nubbyPct">87</span>%</p>
+
+  <div class="row">
+    <button id="nubbyBoostBtn">+1% (snack)</button>
+    <button id="nubbySetBtn" class="ghost">Set %</button>
+    <button id="nubbyResetBtn" class="ghost">Reset</button>
+  </div>
+
+  <p id="nubbyMsg" class="tiny"></p>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <small>© <span id="year"></span> Bubbis HQ</small>
+</footer>
+
+<canvas id="snow"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
